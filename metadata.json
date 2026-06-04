@@ -1,0 +1,5 @@
+{
+  "name": "Investigation Assist (IA)",
+  "description": "A unified workbench for fraud analysts to automate data orchestration, impact simulation, and SOP compliance.",
+  "requestFramePermissions": []
+}
